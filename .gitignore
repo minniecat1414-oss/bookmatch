@@ -11,9 +11,6 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Local data files
-data/*.csv
-
 # Streamlit local secrets
 .streamlit/secrets.toml
 

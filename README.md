@@ -237,7 +237,32 @@ thresholds change.
 -   **Matplotlib** and **Seaborn** --- data visualization
 -   **Streamlit** --- interactive dashboard
 -   **Jupyter Notebook** --- exploratory analysis and presentation of
-    results
+    Results
+
+## Conclusion
+The analysis shows that popularity and reader appreciation are related
+but distinct aspects of book performance in the Goodbooks-10k dataset.
+Books such as The Hunger Games attract very large numbers of ratings,
+while the highest average ratings are not necessarily associated with
+the most popular titles. The very weak Pearson and Spearman correlations
+found in this analysis support the conclusion that a book receiving more
+ratings does not automatically mean that it receives a higher average
+rating.
+
+The author and Goodreads tag analyses reveal differences in the books
+and contributors represented in the dataset. However, tag results should
+be interpreted carefully because Goodreads tags are user-generated, can
+overlap, and do not represent official or exclusive genres. The
+publication-year analysis and the Stephen King case study also show
+variation over time, but they do not establish that publication year
+causes differences in reader ratings.
+
+Overall, Page Turners demonstrates how Python data analysis can be used
+to explore a large book-rating dataset, identify patterns, compare
+groups, and communicate findings through visualizations and an
+interactive dashboard. The results are useful for understanding the
+Goodbooks-10k sample, while the dataset's coverage and user-generated
+information limit how far the conclusions can be generalized.
 
 ## Limitations
 
@@ -266,7 +291,7 @@ To reproduce the analysis:
     root.
 
 ## Author
-Alins Usserbayeva
+Alina Usserbayeva
 Coding for Data Science and Data Management(Python module)--- Page Turners
 
 
